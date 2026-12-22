@@ -7,7 +7,7 @@ tags:
 redirect_from: '/point-to-point-communication-application-random-walk/'
 ---
 
-是时候使用 [发送和接收教程]({{ site.baseurl }}/tutorials/mpi-send-and-receive/) 以及 [`MPI_Probe` 和 `MPI_Status` 教程]({{ site.baseurl }}/tutorials/dynamic-receiving-with-mpi-probe-and-mpi-status/) 中介绍的一些概念来研究具体的应用程序示例了。
+是时候使用 [发送和接收教程]({{ site.baseurl }}/tutorials/mpi-send-and-receive/zh_cn/) 以及 [`MPI_Probe` 和 `MPI_Status` 教程]({{ site.baseurl }}/tutorials/dynamic-receiving-with-mpi-probe-and-mpi-status/zh_cn/) 中介绍的一些概念来研究具体的应用程序示例了。
 本文应用程序模拟了一个被称之为“随机游走”的过程。
 
 > **注意** - 该站点的所有代码都位于 [GitHub]({{ site.github.repo }})。本文的代码位于此 [tutorials/point-to-point-communication-application-random-walk/code]({{ site.github.code }}/tutorials/point-to-point-communication-application-random-walk/code) 目录下。
@@ -302,7 +302,7 @@ for (int m = 0; m < maximum_sends_recvs; m++) {
 
 代码可在 [此处查看]({{ site.github.code }}/tutorials/point-to-point-communication-application-random-walk/code).
 与其他教程相反，此处代码使用 C++。
-在 [安装 MPICH2]({{ site.baseurl }}/tutorials/installing-mpich2/) 时，还安装了 C++ MPI 编译器（除非您另有明确配置）。
+在 [安装 MPICH2]({{ site.baseurl }}/tutorials/installing-mpich2/zh_cn/) 时，还安装了 C++ MPI 编译器（除非您另有明确配置）。
 如果将 MPICH2 安装在本地目录中，请确保已将 MPICXX 环境变量设置为指向正确的 mpicxx 编译器，以便使用我的 makefile。
 
 在我的代码中，我设置了运行脚本来提供运行的默认值：域大小为 100，最大步行大小为 500，每个进程的步行者数量为 20。
@@ -332,7 +332,7 @@ Process 0 received 20 incoming walkers
 ## 下一步是什么？
 
 接下来，我们将开始学习 MPI 中的*集体*通信。
-我们将从 [MPI Broadcast]({{ site.baseurl }}/tutorials/mpi-broadcast-and-collective-communication/) 开始，对于所有教程，请转到 [MPI tutorials]({{ site.baseurl }}/tutorials/).
+我们将从 [MPI Broadcast]({{ site.baseurl }}/tutorials/mpi-broadcast-and-collective-communication/zh_cn/) 开始，对于所有教程，请转到 [MPI tutorials]({{ site.baseurl }}/tutorials/).
 
 另外，在一开始，我告诉您本文中的程序的概念适用于许多并行程序。
 我不想让您垂涎三尺，因此，我在下面提供了一些其他阅读材料，供那些希望了解更多信息的人使用。

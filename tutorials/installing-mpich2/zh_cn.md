@@ -70,4 +70,4 @@ HYDRA build details:
 现在，您已经在本地构建了 MPICH，您可以在该站点上进行一些选择。
 如果您已经具有用于设置本地集群的硬件和资源，建议您继续阅读有关 [在 LAN 中运行 MPI 集群]({{ site.baseurl }}/tutorials/running-an-mpi-cluster-within-a-lan) 的教程。
 如果您无权访问集群或想了解有关构建虚拟化 MPI 集群的更多信息，请阅读有关 [在 Amazon EC2 上构建和运行自己的集群]({{ site.baseurl }}/tutorials/launching-an-amazon-ec2-mpi-cluster/)。
-如果您以任何一种方式构建了集群，或者只是想从计算机上运行其余课程，请继续阅读 [MPI hello world 课程]({{ site.baseurl }}/tutorials/mpi-hello-world/)，其中概述了编程和运行第一个 MPI 程序的基础知识。
+如果您以任何一种方式构建了集群，或者只是想从计算机上运行其余课程，请继续阅读 [MPI hello world 课程]({{ site.baseurl }}/tutorials/mpi-hello-world/zh_cn/)，其中概述了编程和运行第一个 MPI 程序的基础知识。

@@ -7,7 +7,7 @@ tags: MPI_Get_count, MPI_Probe
 redirect_from: '/dynamic-receiving-with-mpi-probe-and-mpi-status/'
 ---
 
-在 [上一节]({{ site.baseurl }}/tutorials/mpi-send-and-receive/) 中，讨论了如何使用 `MPI_Send` 和 `MPI_Recv` 执行标准的点对点通信。
+在 [上一节]({{ site.baseurl }}/tutorials/mpi-send-and-receive/zh_cn/) 中，讨论了如何使用 `MPI_Send` 和 `MPI_Recv` 执行标准的点对点通信。
 但仅仅只介绍了如何发送事先知道消息长度的消息。
 尽管可以将消息的长度作为单独的发送/接收操作发送，但是 MPI 本身仅通过几个额外的函数调用即可支持动态消息。
 在本节中，将讨论如何使用这些功能。
@@ -16,7 +16,7 @@ redirect_from: '/dynamic-receiving-with-mpi-probe-and-mpi-status/'
 
 ## MPI_Status 结构体
 
-如 [上节]({{ site.baseurl }}/tutorials/mpi-send-and-receive/) 所述，`MPI_Recv` 将 `MPI_Status` 结构体的地址作为参数（可以使用 `MPI_STATUS_IGNORE` 忽略）。
+如 [上节]({{ site.baseurl }}/tutorials/mpi-send-and-receive/zh_cn/) 所述，`MPI_Recv` 将 `MPI_Status` 结构体的地址作为参数（可以使用 `MPI_STATUS_IGNORE` 忽略）。
 如果我们将 `MPI_Status` 结构体传递给 `MPI_Recv` 函数，则操作完成后将在该结构体中填充有关接收操作的其他信息。
 三个主要的信息包括：
 
@@ -175,7 +175,7 @@ mpirun -n 2 ./probe
 对于使用标准的阻塞点对点通信例程的理解是否清晰？
 如果是的，那么您已经有能力编写无数的并行应用程序！
 让我们来看一个使用所学例程的高级示例。
-查看 [使用 `MPI_Send`，`MPI_Recv` 和 `MPI_Probe` 的应用程序示例]({{ site.baseurl }}/tutorials/point-to-point-communication-application-random-walk/).
+查看 [使用 `MPI_Send`，`MPI_Recv` 和 `MPI_Probe` 的应用程序示例]({{ site.baseurl }}/tutorials/point-to-point-communication-application-random-walk/zh_cn/).
 
 遇到麻烦？ 困惑？
 随时在下面发表评论，也许我或其他读者会有所帮助。

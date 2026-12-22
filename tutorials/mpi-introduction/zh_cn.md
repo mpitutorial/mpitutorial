@@ -36,4 +36,4 @@ redirect_from: '/mpi-introduction/zh_cn'
 
 当然在很多情况下，某个进程可能需要跟所有其他进程通信。比如主进程想发一个广播给所有的从进程。在这种情况下，手动去写一个个进程点对点的信息传递就显得很笨拙。而且事实上这样会导致网络利用率低下。MPI 有专门的接口来帮我们处理这类所有进程间的*集体性*（collective）通信。
 
-把点对点通信和集体性通信这两个机制合在一起已经可以创造十分复杂的并发程序了。事实上，这两个功能已经强大到我现在不需要再介绍任何 MPI 高级的特性了，我会把那些放到后面的教程中。现在，我们可以从[在单机上安装 MPI]({{ site.baseurl }}/tutorials/installing-mpich2/)或 [启动一个 Amazon EC2 MPI 集群]({{ site.baseurl }}/tutorials/launching-an-amazon-ec2-mpi-cluster/) 开始我们的 MPI 旅途了！如果你已经把 MPI 装好了，那太好了，直接开始这个[MPI Hello World 课程]({{ site.baseurl }}/tutorials/mpi-hello-world)吧。
+把点对点通信和集体性通信这两个机制合在一起已经可以创造十分复杂的并发程序了。事实上，这两个功能已经强大到我现在不需要再介绍任何 MPI 高级的特性了，我会把那些放到后面的教程中。现在，我们可以从[在单机上安装 MPI]({{ site.baseurl }}/tutorials/installing-mpich2/zh_cn/)或 [启动一个 Amazon EC2 MPI 集群]({{ site.baseurl }}/tutorials/launching-an-amazon-ec2-mpi-cluster/) 开始我们的 MPI 旅途了！如果你已经把 MPI 装好了，那太好了，直接开始这个[MPI Hello World 课程]({{ site.baseurl }}/tutorials/mpi-hello-world/zh_cn)吧。

@@ -196,6 +196,6 @@ Process 0 received token -1 from process 4
 如你所见，进程0先把-1这个值传递给了进程1。然后数据会在环里一直传递到进程0。
 ## 接下来
 
-现在你有了对于 `MPI_Send` 和 `MPI_Recv` 的基础理解，是时候对这些方法进行一些深入研究了。下节课，我会讲解[如何预估和动态地接受信息]({{ site.baseurl }}/tutorials/dynamic-receiving-with-mpi-probe-and-mpi-status/)。你也可以再去 [MPI tutorials]({{ site.baseurl }}/tutorials/) 首页查看所有其他的教程。
+现在你有了对于 `MPI_Send` 和 `MPI_Recv` 的基础理解，是时候对这些方法进行一些深入研究了。下节课，我会讲解[如何预估和动态地接受信息]({{ site.baseurl }}/tutorials/dynamic-receiving-with-mpi-probe-and-mpi-status/zh_cn/)。你也可以再去 [MPI tutorials]({{ site.baseurl }}/tutorials/) 首页查看所有其他的教程。
 
 有问题或者感到疑惑？欢迎在下面留言，也许我或者其他的读者可以帮到你。
