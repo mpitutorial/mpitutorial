@@ -7,7 +7,7 @@ tags: MPI_Type_size
 redirect_from: '/performing-parallel-rank-with-mpi/zh_cn'
 ---
 
-在[之前的课程]({{ site.baseurl }}/tutorials/mpi-scatter-gather-and-allgather/)里，我们介绍了 `MPI_Scatter`、`MPI_Gather` 和 `MPI_Allgather`。在这一节中，我们将通过为MPI工具包编写一个实用的功能——并行排名来拓展基本的集体通信（collective communication）。
+在[之前的课程]({{ site.baseurl }}/tutorials/mpi-scatter-gather-and-allgather/zh_cn/)里，我们介绍了 `MPI_Scatter`、`MPI_Gather` 和 `MPI_Allgather`。在这一节中，我们将通过为MPI工具包编写一个实用的功能——并行排名来拓展基本的集体通信（collective communication）。
 
 > **注意** - 这个网站的提到的所有代码都在 [GitHub]({{ site.github.repo }}) 上面。这篇教程的代码在 [tutorials/performing-parallel-rank-with-mpi/code]({{ site.github.code }}/tutorials/performing-parallel-rank-with-mpi/code)。
 
@@ -205,6 +205,6 @@ Rank for 0.684195 on process 3 - 1
 ```
 
 ## 接下来
-在下一节中，我们将开始介绍进阶的集体通信。 下一节课是关于[用 MPI_Reduce 和 MPI_Allreduce 对数字执行reduce]({{ site.baseurl }}/tutorials/mpi-reduce-and-allreduce/)。
+在下一节中，我们将开始介绍进阶的集体通信。 下一节课是关于[用 MPI_Reduce 和 MPI_Allreduce 对数字执行reduce]({{ site.baseurl }}/tutorials/mpi-reduce-and-allreduce/zh_cn/)。
 
 For all lessons, go the the [MPI tutorials]({{ site.baseurl }}/tutorials/).

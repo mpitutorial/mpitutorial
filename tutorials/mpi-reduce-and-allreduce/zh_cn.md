@@ -7,7 +7,7 @@ tags: MPI_Allreduce, MPI_Reduce
 redirect_from: '/mpi-reduce-and-allreduce/'
 ---
 
-在 [上一节]({{ site.baseurl }}/tutorials/performing-parallel-rank-with-mpi) 中，我们介绍了一个使用`MPI_Scatter`和`MPI_Gather`的计算并行排名的示例。 。
+在 [上一节]({{ site.baseurl }}/tutorials/performing-parallel-rank-with-mpi/zh_cn) 中，我们介绍了一个使用`MPI_Scatter`和`MPI_Gather`的计算并行排名的示例。 。
 在本课中，我们将通过`MPI_Reduce`和`MPI_Allreduce`进一步扩展集体通信例程。
 
 > **Note** - 本教程的所有代码都在 [GitHub]({{ site.github.repo }}) 上。本教程的代码位于 [tutorials/mpi-reduce-and-allreduce/code]({{ site.github.code }}/tutorials/mpi-reduce-and-allreduce/code) 下。
@@ -81,7 +81,7 @@ MPI 定义的归约操作包括：
 
 ## 使用 MPI_Reduce 计算均值
 
-在 [上一节]({{ site.baseurl }}/tutorials/mpi-scatter-gather-and-allgather) 中，我们展示了如何使用 `MPI_Scatter` 和 `MPI_Gather` 计算平均值。
+在 [上一节]({{ site.baseurl }}/tutorials/mpi-scatter-gather-and-allgather/zh_cn) 中，我们展示了如何使用 `MPI_Scatter` 和 `MPI_Gather` 计算平均值。
 使用 `MPI_Reduce` 可以简化上一节的代码。
 以下是本节示例代码中 [reduce_avg.c]({{ site.github.code }}/tutorials/mpi-reduce-and-allreduce/code/reduce_avg.c) 的片段。
 
@@ -219,6 +219,6 @@ Mean - 0.501100, Standard deviation = 0.301126
 ## Up next
 
 现在您可以轻松使用所有常见的集合 - `MPI_Bcast`，`MPI_Scatter`，`MPI_Gather` 和 `MPI_Reduce`，我们可以利用它们来构建复杂的并行程序。
-在下一节中，我们将开始研究 [MPI 组和通讯器]({{ site.baseurl }}/tutorials/introduction-to-groups-and-communicators/).
+在下一节中，我们将开始研究 [MPI 组和通讯器]({{ site.baseurl }}/tutorials/introduction-to-groups-and-communicators/zh_cn/).
 
 对于所有教程，请转到 [MPI 教程部分]({{ site.baseurl }}/tutorials/).
